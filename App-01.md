@@ -34,6 +34,8 @@ The Application should:
 ### Class Diagram
 *The student should add a Class diagram of their completed App01 here*
 
+![Class Diagram](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/class.png)
+
 ## Required Screen Shots
 ### Screen Shot 1 
 One Sample Conversion with valid data
