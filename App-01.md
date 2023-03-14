@@ -39,14 +39,18 @@ The Application should:
 One Sample Conversion with valid data
 *The student must replace this screen shot with a similar one containing their name.*
 
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%203%20Conversion.png)
+![Screen Shot](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/Sc1.png)
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
+![Screen Shot](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/Sc2.png)
+
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
+![Screen Shot](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/Sc3.png)
+
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
 
