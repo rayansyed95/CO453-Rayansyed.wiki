@@ -54,6 +54,7 @@ If choices of distance units are 1 to 3 then entering 4 should lead to an error 
 
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
+![Screen Shot](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/A1All.png)
 
 ## Feature Testing
 ### Unit Testing (50% of Testing)
@@ -82,8 +83,8 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. May be use some UI feature to make it more attractive for user
+2. The display of output numbers can be formatted, like thousand separators
+3. More units choice can be given to the users
+4. The user at the end of each conversion can be given a choice to either end the conversion or resume the program
+5. Rounding off the result based on the precision that the user wants
