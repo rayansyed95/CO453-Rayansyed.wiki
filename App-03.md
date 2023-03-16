@@ -42,8 +42,8 @@ The first version of this application will allow a tutor to enter a single mark 
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Tabular display of results
+2. Arrays can be used to store students data belonging to different classes or courses
+3. Graphical display of grade profile in form of pie - charts
+4. More functionality can be added. Like A complete student profile based on all subject results
+5. Improvement in testing / validation. 
