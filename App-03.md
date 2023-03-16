@@ -25,7 +25,7 @@ The first version of this application will allow a tutor to enter a single mark 
 | 0-39 | F | Fail |
 ## Design
 ### UML: Use Case Diagram
-*to be inserted by the student*
+![App 03](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/UML%20Use%20Case%20-%20Use%20case%20diagram.png)
 ### UML: Class Diagram 
 *to be inserted by the student*
 ## Testing
@@ -33,7 +33,10 @@ The first version of this application will allow a tutor to enter a single mark 
 ### Console Screen Shot
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
-![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
+![App03](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/A3Sc1.png)
+![App03](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/A3Sc2.png)
+![App03](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/A3Sc3.png)
+![App03](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/A3Sc4.png)
 
 ### Results of Unit Testing
 *Unit testing screen shot to be inserted by the student*
