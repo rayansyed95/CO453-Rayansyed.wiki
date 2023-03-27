@@ -32,15 +32,23 @@ The user can:-
 *to be inserted by the student*
 ### UML: Class Diagram
 *to be replaced by the student*
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+![Class Diagram](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/A4ClassDiag.png)
 ## Testing
-*Just add a screen shot of the 9 features listed*
+![Testing](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/A4Sc1.png)
+![Testing](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/A4Sc2.png)
+![Testing](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/A4Sc3.png)
+![Testing](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/A4Sc4.png)
+![Testing](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/A4Sc5.png)
+![Testing](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/A4Sc6.png)
+![Testing](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/A4Sc7.png)
+![Testing](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/A4Sc8.png)
+![Testing](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/A4Sc9.png)
 ### Black Box Testing
 *NONE*
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvement: Like / Dislike / Comment / Delete can be added in main menu
+2. Extension: Login System in future
+3. Extension: A web version and / or a mobile version in future
+4. Better UI / UX can be implemented 
+5. Limitations: Currently limited to only text based posts (in both cases)
