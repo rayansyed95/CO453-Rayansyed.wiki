@@ -30,7 +30,7 @@ The user can:-
 ## Design
 ### UML: Use Case Diagram 
 *to be inserted by the student*
-![UML case diagram](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/App%204%20Use%20Case%20Diagram.png)
+![UML case diagram](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/A4UML-Case.png)
 ### UML: Class Diagram
 *to be replaced by the student*
 ![Class Diagram](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/A4ClassDiag.png)
