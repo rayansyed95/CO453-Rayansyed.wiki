@@ -14,7 +14,7 @@ You can start the game from scratch with a new MonogGame project (see the videos
 [App05 MonoGame Template for Mac IOS](https://github.com/BNU-CO453/MacApp05Game)      
 [Blank MonoGame using OpenGL for Mac and Windows](https://github.com/BNU-CO453/MonoGameOpenGL.git)
    
-![MonoGame](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Game-Full-Screen.png)
+![MonoGame](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Game-full-screen.png)
 # General Game Requirements
 *The student must remove these general features and replace them with a specific game summary and list of proposed specific game features to gain the marks.  The deadline is Week 11*
 
@@ -89,13 +89,10 @@ Post conditions: The player can fire multiple projectiles at once.
 ![Game's Class Diagram Sprite Inheritance](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/sprite-inheritance.png)
 
 # Game Testing
-## Example Finished Game
-![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
-
 ## Screen Shots
-*At least 4 screen shots Game start, middle and end
-*A live demonstration or video of winning the game*
-*A live demonstration or video example of loosing the game*
+![Game screenshots](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Game-start.png)
+![Game screenshots](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Game-middle.png)
+![Game screenshots](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Game-lose.png)
 
 # Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
