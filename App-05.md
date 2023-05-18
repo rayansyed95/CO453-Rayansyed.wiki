@@ -40,7 +40,7 @@ The game must be based on an Object-Oriented approach using at least three class
 
 # Game Analysis & Design
 ## Game Use Case Diagram 
-(https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Use%20Case%20Diagram.png)
+![Game's use case diagram](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Use%20Case%20Diagram.png)
 
 ## Use Case Descriptions 
 Use Case: Shoot Projectile
@@ -84,10 +84,9 @@ Post conditions: The player can fire multiple projectiles at once.
 
 
 ## Game Class Diagram 
-[*Game Class and Controllers: This must be reverse engineered after coding is completed*
-](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Class%20Diagram.jpg)
+![Game's Class Diagram](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Class%20Diagram.jpg)
 ## Game Class Diagram 
-(https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/sprite-inheritance.png)
+![Game's Class Diagram Sprite Inheritance](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/sprite-inheritance.png)
 
 # Game Testing
 ## Example Finished Game
