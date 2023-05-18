@@ -40,16 +40,54 @@ The game must be based on an Object-Oriented approach using at least three class
 
 # Game Analysis & Design
 ## Game Use Case Diagram 
-*This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
+(https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Use%20Case%20Diagram.png)
 
 ## Use Case Descriptions 
-*This must be created before coding starts and you tutor should mark it before you start coding in week 11*
+Use Case: Shoot Projectile
+Description: This use case represents the action of the player shooting a projectile to hit zombies and earn score.
+Actors: Player
+Preconditions: The game is in progress, and the player has ammunition available.
+Flow of Events:
+The player aims at a zombie using the mouse cursor.
+The player clicks the left mouse button to shoot a projectile.
+The projectile is created and launched towards the aimed position.
+The projectile collides with a zombie, resulting in a score increase.
+Post conditions: The projectile is created and launched, and the score is updated.
+
+Use Case: Zombie Attack
+Description: This use case represents the action of zombies approaching the player and attacking them.
+Actors: Player, Zombie
+Preconditions: The game is in progress, and there are zombies present in the game world.
+Flow of Events:
+Zombies move towards the player's position with a specific speed.
+If a zombie reaches the player's position, it initiates an attack.
+The player's health is reduced based on the severity of the attack.
+Post conditions: The player's health is updated, and the game continues.
+
+Use Case: Level Change
+Description: This use case represents the change in game level after a specific duration.
+Actors: System
+Preconditions: The game is in progress, and the specified time interval for level change has passed.
+Flow of Events:
+After the specified time interval, the system triggers a level change.
+The level is incremented, and the speed of the zombies increases.
+Post conditions: The game level is updated, and the speed of zombies is adjusted.
+
+Use Case: Increased Firing Intensity
+Description: This use case represents the increase in firing intensity as the player achieves a certain score threshold.
+Actors: Player
+Preconditions: The game is in progress, and the player has achieved the specified score threshold.
+Flow of Events:
+The system detects that the player has reached the score threshold.
+The firing intensity is increased, allowing the player to shoot multiple projectiles simultaneously.
+Post conditions: The player can fire multiple projectiles at once.
+
 
 ## Game Class Diagram 
-*Game Class and Controllers: This must be reverse engineered after coding is completed*
-
+[*Game Class and Controllers: This must be reverse engineered after coding is completed*
+](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Class%20Diagram.jpg)
 ## Game Class Diagram 
-*Sprites Inheritance: This must be reverse engineered after coding is completed*
+(https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/sprite-inheritance.png)
 
 # Game Testing
 ## Example Finished Game
@@ -62,8 +100,8 @@ The game must be based on an Object-Oriented approach using at least three class
 
 # Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Limitation: Time-based Power-ups - Implement power-ups that have a limited duration. For example, temporary invincibility or increased firing rate for a limited time. This adds a strategic element to the game as players must time their power-ups effectively.
+2. Extension: Multiple Player Characters - Allow players to choose from different characters, each with unique abilities or attributes. This adds variety and replay value to the game, as players can experiment with different playstyles and strategies.
+3. Limitation: Limited Ammunition - Introduce a limitation on ammunition for the player's projectiles. This adds a challenge for the player, forcing them to manage their ammunition wisely and making each shot count. It also adds an element of resource management to the gameplay.
+4. Extension: Upgradable Weapons - Implement a system where players can upgrade their weapons over time by collecting in-game currency or achieving certain milestones. Upgrades can include increased damage, larger projectile range, or special abilities. This provides a sense of progression and rewards players for their performance.
+5. Limitation: Dynamic Environment - Introduce obstacles or changing elements in the game environment that affect gameplay. For example, moving platforms or destructible barriers that require players to adapt their strategies. This adds complexity and unpredictability to the gameplay, keeping players engaged and challenged.
