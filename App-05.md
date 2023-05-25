@@ -90,11 +90,11 @@ Post conditions: The player can fire multiple projectiles at once.
 
 # Game Testing
 ## Screen Shots
-![Game screenshots]https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Zcs%20(2).jpg
-![Game screenshots]https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Zcs%20(3).jpg
-![Game screenshots]https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Zcs%20(4).jpg
-![Game screenshots]https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Zcs%20(5).jpg
-![Game screenshots]https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Zcs%20(6).jpg
+![Game screenshots](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Zcs%20(2).jpg)
+![Game screenshots](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Zcs%20(3).jpg)
+![Game screenshots](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Zcs%20(4).jpg)
+![Game screenshots](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Zcs%20(5).jpg)
+![Game screenshots](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Zcs%20(6).jpg)
 
 
 # Evaluation
