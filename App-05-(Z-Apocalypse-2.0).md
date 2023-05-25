@@ -152,9 +152,9 @@ Post conditions: The player can fire multiple projectiles at once.
 
 | Test           | Data                   | Expected Result                                    | Actual Result                                    | Comment |
 |----------------|------------------------|----------------------------------------------------|--------------------------------------------------|---------|
-| Gun projectile | Gun projectile         | The main character shoots 4 bullets in one line if you press the mouse left click button once      | The main character shoots 4 bullet in one line if you press the mouse left click button once    | ok      |
-| Gun projectile | Gun projectile upgrade 1| After the first upgrade, the main character shoots 8 bullets in two lines if you press the mouse left click button once | After the upgrade, the main character shoots 8 bullets in two lines if you press the mouse left click button once | ok      |
-| Gun projectile | Gun projectile upgrade 2| After the second upgrade, the main character shoots 12 bullets in three separate lines if you press the mouse left click button once | After the second upgrade, the main character shoots 12 bullets in three separate lines if you press the mouse left click button once | ok |
+| Gun projectile | Gun projectile         | The main character shoots 4 bullets in one line if you press any button on the mouse once      | The main character shoots 4 bullets in one line if you press any button on the mouse once    | ok      |
+| Gun projectile | Gun projectile upgrade 1| After the first upgrade, the main character shoots 8 bullets in two lines if you press any button on the mouse once  | After the upgrade, the main character shoots 8 bullets in two lines if you press any button on the mouse once  | ok      |
+| Gun projectile | Gun projectile upgrade 2| After the second upgrade, the main character shoots 12 bullets in three separate lines if you press any button on the mouse once  | After the second upgrade, the main character shoots 12 bullets in three separate lines if you press any button on the mouse once  | ok |
 
 ## Black Box Tests on Print text "Win" or "Lose"
 
