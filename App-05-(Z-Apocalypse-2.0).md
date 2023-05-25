@@ -118,10 +118,10 @@ Post conditions: The player can fire multiple projectiles at once.
 
 | Test           | Data      | Expected Result                                                  | Actual Result                                                  | Comment |
 |----------------|-----------|------------------------------------------------------------------|------------------------------------------------------------------|---------|
-| Main Character | move up   | The character moves north using the up arrow key                 | The character moves north using the up arrow key                | ok      |
-| Main Character | move down | The character moves south using the down arrow key               | The character moves south using the down arrow key              | ok      |
-| Main Character | move left | The character moves west using the left arrow key                | The character moves west using the left arrow key               | ok      |
-| Main Character | move right| The character moves east using the right arrow key               | The character moves east using the right arrow key              | ok      |
+| Main Character | move up   | The character moves north using the (W) key                 | The character moves north using the (W) key                | ok      |
+| Main Character | move down | The character moves south using the (S) key               | The character moves south using the (S) key              | ok      |
+| Main Character | move left | The character moves west using the (A) key                | The character moves west using the (A) key               | ok      |
+| Main Character | move right| The character moves east using the (D) key               | The character moves east using the (D) key              | ok      |
 | Main Character | face up   | The character faces north when the mouse cursor is dragged up    | The character faces north when the mouse cursor is dragged up   | ok      |
 | Main Character| face down | The character faces south when the mouse cursor is dragged down  | The character faces south when the mouse cursor is dragged down | ok      |
 | Main Character | face left| The character faces west when the mouse cursor is dragged left   | The character faces west when the mouse cursor is dragged left  | ok      |
