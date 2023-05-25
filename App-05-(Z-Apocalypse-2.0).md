@@ -177,6 +177,8 @@ Post conditions: The player can fire multiple projectiles at once.
 | Sound Effects | Weapon Upgrade | Sound effect plays when weapon upgrade is ready | Sound effect plays when weapon upgrade is ready | ok |
 | Sound Effects | Gun shot | Sound effect plays when the gun fires | Sound effect plays when the gun fires | ok |
 | Sound Effects | Player hit | Sound effect plays when the player is hit | Sound effect plays when the player is hit | ok |
+| Sound Effects | Player wins | Sound effect plays when the player wins | Sound effect plays when the player wins | ok |
+| Sound Effects | Player loses | Sound effect plays when the player dies | Sound effect plays when the player is dies | ok |
 
 ## Black Box Tests on Obstacles
 
@@ -184,7 +186,7 @@ Post conditions: The player can fire multiple projectiles at once.
 | -- | -- | -- | -- | -- |
 | Obstacles | Collision with Player | Player cannot move through obstacles | Player cannot move through obstacles | ok |
 | Obstacles | Collision with Zombies | Zombies cannot move through obstacles | Zombies cannot move through obstacles | ok |
-| Obstacles | Projectile interaction | Projectiles cannot move through obstacles | Projectiles cannot move through obstacles | ok |
+| Obstacles | Projectile interaction | Projectiles cannot fire through obstacles | Projectiles cannot fire through obstacles | ok |
 
 
 
