@@ -14,7 +14,7 @@ You can start the game from scratch with a new MonogGame project (see the videos
 [App05 MonoGame Template for Mac IOS](https://github.com/BNU-CO453/MacApp05Game)      
 [Blank MonoGame using OpenGL for Mac and Windows](https://github.com/BNU-CO453/MonoGameOpenGL.git)
    
-![MonoGame](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Game-full-screen.png)
+![MonoGame][(https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Game-full-screen.png)](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Zcs%20(1).jpg)
 # General Game Requirements
 *The student must remove these general features and replace them with a specific game summary and list of proposed specific game features to gain the marks.  The deadline is Week 11*
 
