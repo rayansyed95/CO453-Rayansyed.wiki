@@ -40,7 +40,7 @@ The game must be based on an Object-Oriented approach using at least three class
 
 # Game Analysis & Design
 ## Game Use Case Diagram 
-![Game's use case diagram](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Use%20Case%20Diagram.png)
+![Game's use case diagram](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/zombie-use%20case.png)
 
 ## Use Case Descriptions 
 Use Case: Shoot Projectile
@@ -84,9 +84,9 @@ Post conditions: The player can fire multiple projectiles at once.
 
 
 ## Game Class Diagram 
-![Game's Class Diagram](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Class%20Diagram.jpg)
-## Game Class Diagram 
-![Game's Class Diagram Sprite Inheritance](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/sprite-inheritance.png)
+![Game's Class Diagram](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/zombie-class-diagram.png)
+## Game Class Diagram - Sprite Inheritance
+![Game's Class Diagram Sprite Inheritance](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/zombie-sprite.png)
 
 # Game Testing
 ## Screen Shots
