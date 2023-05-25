@@ -139,7 +139,7 @@ Post conditions: The player can fire multiple projectiles at once.
 
 | Test              | Data   | Expected Result                                                   | Actual Result                                                   | Comment |
 |-------------------|--------|-------------------------------------------------------------------|-------------------------------------------------------------------|---------|
-| Player's health bar| health | The player will lose health and die if collided with a zombie six times | The player will lose health and die if collided with a zombie six times | ok |
+| Player's health bar| health | The player will lose health and die if collided with a zombie 7 times | The player will lose health and die if collided with a zombie 7 times | ok |
 
 ## Black Box Tests on Upgrade button
 
