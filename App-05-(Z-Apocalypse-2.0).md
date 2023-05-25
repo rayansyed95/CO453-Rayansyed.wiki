@@ -112,7 +112,7 @@ Post conditions: The player can fire multiple projectiles at once.
 |-----------|-------|------------------------------------------------------------------------------|----------------------------------------------------------------------------|---------|
 | Scoreboard| score | Display score based on player's zombie kills on the top right of the screen   | Display score based on player's zombie kills on the top right of the screen | ok      |
 | Scoreboard| cash  | Display cash accumulated every zombie kill on the top right of the screen     | Display cash accumulated every zombie kill on the top right of the screen  | ok      |
-| Scoreboard| level | Display current level which changes every 60 seconds                          | Display current level which changes every 60 seconds                       | ok      |
+| Scoreboard| level | Display current level which changes every 80 seconds                          | Display current level which changes every 80 seconds                       | ok      |
 
 ## Black Box Tests on Main Character
 
